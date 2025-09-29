@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ATC_13_DisplayEmptyCartMessage</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9fe6e140-aa7d-4c74-891c-e8907821e603</testCaseGuid>
+</TestCaseEntity>

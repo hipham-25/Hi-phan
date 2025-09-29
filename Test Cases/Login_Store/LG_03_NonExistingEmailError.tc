@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG_03_NonExistingEmailError</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>43b55d00-900a-4cdb-8049-98f83f928aaf</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>UP_07_UpdatePriceValidation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3f4feca2-ca56-4f75-8d6e-4728b757060e</testCaseGuid>
+</TestCaseEntity>

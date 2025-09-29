@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG_01_SuccessfullLogin</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>23dc6524-08df-4d62-ac8b-fbfbe11e0ac8</testCaseGuid>
+</TestCaseEntity>

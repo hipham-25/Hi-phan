@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG_05_CloseLoginRedirect</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4449a6ec-efb8-4c9f-bb8e-528b0f3cd117</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ATC_05_IncreaseProductQuantity</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>37a6f14a-888c-48a7-bc9c-e91b4b42def9</testCaseGuid>
+</TestCaseEntity>

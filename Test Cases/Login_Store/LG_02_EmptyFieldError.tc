@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG_02_EmptyFieldError</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>acd8f48d-fc0e-41fb-a6ea-2a3af9324048</testCaseGuid>
+</TestCaseEntity>

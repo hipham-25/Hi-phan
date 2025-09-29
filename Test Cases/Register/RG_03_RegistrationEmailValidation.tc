@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>RG_03_RegistrationEmailValidation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>025cdc54-4093-46f9-ad49-253bed05dde6</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>RG_02_RegistrationRequiredFields</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b863bfc5-1ca1-4cb8-b739-04f3c8ff86ca</testCaseGuid>
+</TestCaseEntity>

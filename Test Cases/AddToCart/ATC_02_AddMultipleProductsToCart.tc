@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ATC_02_AddMultipleProductsToCart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0ab94e84-208d-45a0-bd8a-0b329ad91cb9</testCaseGuid>
+</TestCaseEntity>

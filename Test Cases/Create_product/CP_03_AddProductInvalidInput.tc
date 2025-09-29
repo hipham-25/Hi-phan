@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>CP_03_AddProductInvalidInput</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59bfa1ba-0e09-4ac0-80d0-ed4d8cb8f950</testCaseGuid>
+</TestCaseEntity>

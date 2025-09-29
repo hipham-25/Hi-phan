@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>UP_08_DiscountedPriceValidation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>780ef018-c296-4eca-bb1c-7d60f2c3df3a</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>CP_04_AddProductWithImage</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59295cbf-f615-4cde-bc0d-aa69a6ed6956</testCaseGuid>
+</TestCaseEntity>

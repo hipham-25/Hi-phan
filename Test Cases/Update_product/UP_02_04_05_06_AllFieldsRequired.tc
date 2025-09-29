@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>UP_02_04_05_06_AllFieldsRequired</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4a07e0c8-0fe5-4e96-8a0b-efac57497fd2</testCaseGuid>
+</TestCaseEntity>

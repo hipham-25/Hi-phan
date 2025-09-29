@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>UP_01_UpdateProductSuccess</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1da7068f-9ff3-4446-9b4c-3beed40bcfec</testCaseGuid>
+</TestCaseEntity>

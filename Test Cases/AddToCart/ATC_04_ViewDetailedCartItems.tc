@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ATC_04_ViewDetailedCartItems</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>14dee630-0c20-4acb-b9b5-69ac3058a27f</testCaseGuid>
+</TestCaseEntity>

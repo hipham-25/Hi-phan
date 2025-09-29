@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>UP_03_ProductNameFieldLimit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f492dea7-db2d-40dc-94aa-620781754d3c</testCaseGuid>
+</TestCaseEntity>

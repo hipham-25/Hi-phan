@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>CP_08_VerifyExpirationDate</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>19e1adf8-7fdd-4129-a1a7-231e7ec823a4</testCaseGuid>
+</TestCaseEntity>

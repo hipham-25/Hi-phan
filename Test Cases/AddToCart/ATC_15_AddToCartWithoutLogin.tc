@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ATC_15_AddToCartWithoutLogin</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9934e9b4-933d-4e66-8470-497beb3b6989</testCaseGuid>
+</TestCaseEntity>

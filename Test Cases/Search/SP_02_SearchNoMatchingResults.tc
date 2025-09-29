@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SP_02_SearchNoMatchingResults</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6b86dcb3-3382-470f-9700-adf2dfdac2e5</testCaseGuid>
+</TestCaseEntity>
